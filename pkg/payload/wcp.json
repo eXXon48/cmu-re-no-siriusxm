@@ -1,0 +1,32 @@
+{
+ "ops": [
+  {
+   "set": {
+    "xpath": "//service[@name='jciSXMS']/@autorun",
+    "value": "no",
+    "reason": "SiriusXM module service; SiriusXM is US-only and this is an EU unit; it only costs boot time"
+   }
+  },
+  {
+   "set": {
+    "xpath": "//service[@name='jciSXMS']/@reset_board",
+    "value": "no",
+    "reason": "turned off: if anything still starts it and it fails, it must not reset the head unit"
+   }
+  },
+  {
+   "set": {
+    "xpath": "//service[@name='jciXMMGR']/@autorun",
+    "value": "no",
+    "reason": "SiriusXM manager; SiriusXM is US-only and this is an EU unit; it only costs boot time"
+   }
+  },
+  {
+   "set": {
+    "xpath": "//service[@name='jciXMMGR']/@reset_board",
+    "value": "no",
+    "reason": "turned off: if anything still starts it and it fails, it must not reset the head unit"
+   }
+  }
+ ]
+}

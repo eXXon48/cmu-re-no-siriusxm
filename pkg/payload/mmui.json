@@ -1,0 +1,22 @@
+{
+ "ops": [
+  {
+   "remove": {
+    "xpath": "//Config[@name='satradio']",
+    "reason": "MMUI loads the UIA module of every configured app one by one before it answers the GUI; this one is never used here, so dropping it brings the Home screen sooner"
+   }
+  },
+  {
+   "remove": {
+    "xpath": "//Config[@name='xmaudio']",
+    "reason": "MMUI loads the UIA module of every configured app one by one before it answers the GUI; this one is never used here, so dropping it brings the Home screen sooner"
+   }
+  },
+  {
+   "remove": {
+    "xpath": "//Config[@name='xmdata']",
+    "reason": "MMUI loads the UIA module of every configured app one by one before it answers the GUI; this one is never used here, so dropping it brings the Home screen sooner"
+   }
+  }
+ ]
+}
